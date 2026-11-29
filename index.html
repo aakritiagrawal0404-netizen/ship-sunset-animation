@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html, body{
+            height: 100%;
+            width: 100%;
+        }
+        div{
+            height: 100%;
+            width: 100%;
+            background-image: url("https://i.pinimg.com/736x/c4/eb/a2/c4eba24bd3c8a6d47fb2ebffca4f8a3b.jpg");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: relative;
+        }
+        img{
+            height: 150px;
+            width: 120px;
+          position: absolute;
+         bottom: 0%;
+         left: 0%;
+         animation-name: plane;
+         animation-duration: 20s;
+         animation-iteration-count: infinite;
+         
+
+        }
+        div img{
+            background: none;
+            mix-blend-mode:multiply ;
+        }
+        @keyframes plane{
+            from{
+                left: 0%;
+                bottom: 20%;
+
+            }
+            to{
+                left: 95%;
+                bottom: 20%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+<img src="https://i.pinimg.com/736x/10/8b/74/108b748b223db8c3adb97a2d3194eae1.jpg">
+    </div>
+</body>
+</html>
