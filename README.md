@@ -17,3 +17,5 @@ A simple CSS animation featuring a ship moving from left to right against a suns
 - Duration: 20 seconds
 - Infinite horizontal movement
 
+### Live Demo
+https://ship-sunset-animation.vercel.app/
